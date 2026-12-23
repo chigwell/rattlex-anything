@@ -1,0 +1,12 @@
+[package]
+name = "rattlex-anything"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Record and replay stateful ports to Rattlex, check proofs and benchmark them"
+repository = "https://github.com/chigwell/rattlex-anything"
+
+[dependencies]
+anyhow = "1"
+serde_json = { version = "1", features = ["arbitrary_precision"] }
+sha2 = "0.10"

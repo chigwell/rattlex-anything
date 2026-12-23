@@ -1,0 +1,3 @@
+{"case":"move","seed":37,"step":0,"object":1,"op":"new","args":[0]}
+{"case":"move","seed":37,"step":1,"object":1,"op":"advance","args":[2]}
+{"case":"move","seed":37,"step":2,"object":1,"op":"advance","args":[5]}
